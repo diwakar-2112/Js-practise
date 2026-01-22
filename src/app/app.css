@@ -1,0 +1,108 @@
+/* Layout */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background: #f4f6f8;
+  font-family: system-ui, sans-serif;
+}
+
+/* Title */
+.title {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Cards */
+.card {
+  background: #fff;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+/* Game Header */
+.current-player {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.current-player span {
+  font-weight: 600;
+}
+
+/* Dice */
+.dice-value {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: #fff;
+}
+
+.primary-btn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.secondary-btn {
+  background: #e5e7eb;
+  margin-top: 0.5rem;
+}
+
+/* Table */
+.scoreboard h2 {
+  margin-bottom: 1rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+}
+
+th {
+  background: #f1f5f9;
+  font-weight: 600;
+}
+.active-player {
+  background-color: #dbeafe;
+  font-weight: 600;
+}.dice-value {
+  font-size: 1.4rem;
+  margin-top: 1rem;
+}
+
+.rolling {
+  animation: shake 0.2s infinite;
+}
+
+@keyframes shake {
+  0% { transform: rotate(0deg); }
+  25% { transform: rotate(5deg); }
+  50% { transform: rotate(-5deg); }
+  75% { transform: rotate(5deg); }
+  100% { transform: rotate(0deg); }
+}
+
